@@ -1,10 +1,10 @@
 window.PORTFOLIO = {
   hero: {
-    eyebrow: "Business Analyst · Techno-Functional",
+    eyebrow: "Technical Business Analyst · 4 years in IT",
     title: "Turning complex requirements into clear, buildable solutions.",
     intro: "4 years in IT across software development and business analysis, with hands-on experience in requirement gathering, BRD/FRD/SRS, user stories, UAT, process mapping, SQL validation and Power BI requirements.",
     location: "New Delhi",
-    roles: "Open to Business Analyst, Technical BA, IT BA and Functional Consultant roles"
+    roles: "Open to Technical BA, IT BA, Business Systems Analyst and Functional Consultant roles · Remote preferred · Hybrid NCR"
   },
   kpis: [
     ["60+", "User stories"],
@@ -28,31 +28,31 @@ window.PORTFOLIO = {
   ],
   projects: [
     {
-      title: "CZA ZOOMIS",
+      title: "Government digital application",
       subtitle: "Requirements validation · UAT · Product documentation",
       summary: "Worked as a techno-functional BA on a large web application, translating implemented workflows into clear functional documentation and validating the product against approved requirements.",
       bullets: [
-        "Verified SRS versions v0.1–v3.0 against the live application and documented requirement-to-implementation gaps.",
-        "Authored a 150-page user manual with 300+ screenshots across 24 chapters for end-user adoption.",
-        "Prepared Finance & Grant Management business logic and a role-permission matrix covering 93 permissions across 3 roles.",
+        "Verified SRS versions against the live application and documented requirement-to-implementation gaps.",
+        "Authored a 150-page user manual with 300+ screenshots for end-user adoption.",
+        "Prepared Finance & Grant Management business logic and a role-permission matrix.",
         "Logged 50+ functional issues in Jira and coordinated UAT, weekly status reporting and stakeholder follow-ups."
       ],
       tags: ["SRS", "UAT", "Jira", "Roles & Permissions"]
     },
     {
-      title: "SENTINEL – DPDP Compliance",
+      title: "Consent management and compliance",
       subtitle: "Gap analysis · Process design · Prototype",
       summary: "Analysed consent-management and compliance workflows to identify missing business journeys and translate gaps into implementable solution concepts.",
       bullets: [
         "Performed structured gap analysis and identified 6 missing process flows in the existing solution.",
         "Proposed 5 new functional modules to address the identified compliance and workflow gaps.",
         "Created Figma wireframes to communicate the proposed user journeys with business and technical teams.",
-        "Supported a clickable HTML prototype deployed on Netlify for early solution validation."
+        "Supported a clickable HTML prototype for early solution validation."
       ],
       tags: ["Gap Analysis", "Figma", "Process Mapping", "Prototype"]
     },
     {
-      title: "UDISE / ADP Power BI Dashboards",
+      title: "District-level reporting dashboards",
       subtitle: "KPI definition · SQL validation · Reporting",
       summary: "Supported analytics requirements by converting reporting needs into measurable KPIs, drill-down behaviour and data-validation rules for district-level dashboards.",
       bullets: [
@@ -64,35 +64,35 @@ window.PORTFOLIO = {
       tags: ["Power BI", "SQL", "Data Validation", "KPI Analysis"]
     },
     {
-      title: "e-NagarSewa Mobile Services",
+      title: "Citizen-service mobile application",
       subtitle: "User stories · API mapping · Mobile journeys",
       summary: "Bridged UI requirements and backend behaviour for citizen-service workflows, helping technical teams plan API exposure for mobile application modules.",
       bullets: [
-        "Performed screen-wise Figma-to-API mapping for Trade Licence, Food NOC and Public Grievance services.",
+        "Performed screen-wise Figma-to-API mapping for citizen-service workflows.",
         "Mapped front-end fields and actions to the existing Java Spring MVC backend for planned JSON API exposure.",
-        "Prepared user stories and acceptance-focused requirements for Trade and Grievance modules."
+        "Prepared user stories and acceptance-focused requirements for service modules."
       ],
       tags: ["User Stories", "API Mapping", "Figma", "Mobile App"]
     },
     {
-      title: "Saksham TMIS / LMIS",
+      title: "Multi-module enterprise application",
       subtitle: "SRS · Validation rules · NFRs",
       summary: "Converted multi-module programme requirements into structured, development-ready specifications aligned with application architecture and tester feedback.",
       bullets: [
-        "Prepared TMIS SRS v2.0 covering 8 modules and 3 user levels: State, District and Block.",
-        "Documented 50+ functional requirements, 100+ validation rules and non-functional requirements.",
+        "Prepared an SRS with module-level requirements and role-based user journeys.",
+        "Documented functional requirements, validation rules and non-functional requirements.",
         "Aligned functional documentation with the backend stack and API documentation available to the team.",
-        "Updated LMIS SRS based on tester feedback and supported Phase 2 scope consolidation."
+        "Updated the SRS based on tester feedback and supported Phase 2 scope consolidation."
       ],
       tags: ["SRS", "NFRs", "Validation", "Swagger"]
     },
     {
-      title: "MPR / PMS / HRMS",
+      title: "Enterprise operations and HR workflows",
       subtitle: "Validation · Data dictionary · Enterprise workflows",
       summary: "Created reusable BA artefacts for enterprise modules to improve requirement clarity, data understanding and QA/UAT readiness.",
       bullets: [
         "Built field-level validation sheets across project, tender, HR and administration modules.",
-        "Created an MPR data dictionary covering 62 tables and 759 columns.",
+        "Created a data dictionary documenting key tables and fields.",
         "Documented workflows for projects, issues, backlog, teams, workload, roles, settings and audit logs.",
         "Supported HRMS documentation for policy management, letter workflows and variable-based templates."
       ],
@@ -109,7 +109,7 @@ window.PORTFOLIO = {
     title: "AI-assisted Business Analysis",
     intro: "I use generative AI as a productivity layer in BA work while keeping business context, requirement accuracy and final validation human-led.",
     capabilities: [
-      "Use ChatGPT and Claude to accelerate first drafts of BA documentation.",
+      "Use ChatGPT and Claude to accelerate first drafts of BA documentation with synthetic or approved inputs.",
       "Structure user stories, acceptance criteria and test-scenario ideas from validated requirements.",
       "Summarise and organise long requirement discussions into review-ready inputs.",
       "Review AI-generated outputs against source requirements before using them in project artefacts."
@@ -124,6 +124,6 @@ window.PORTFOLIO = {
   contact: {
     email: "prachiverma1908@gmail.com",
     phone: "+91-9354943259",
-    linkedin: "https://linkedin.com/in/prachi-verma-559073201"
+    linkedin: "https://www.linkedin.com/in/prachiverma19/"
   }
 };
